@@ -1,0 +1,6 @@
+{
+  "name": "TripMate",
+  "description": "Plan Less. Explore More. AI-powered travel planner for personalized itineraries, destination discovery, packing checklists, and trip budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
